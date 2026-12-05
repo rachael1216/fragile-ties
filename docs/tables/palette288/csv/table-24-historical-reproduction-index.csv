@@ -1,0 +1,9 @@
+result,manuscript_reference,retained_inputs,reproduction_route_as_printed
+Sample and model tables,Figure 2,"condition_coverage.csv, strata_by_style.csv","Sum the cross-tabulation rows, and use plot_dual.py for the sample charts."
+Focal rates and score paths,"Figure 4, Propositions 1–2","geometry_profiles.csv, focal_rates.csv, condition_coverage.csv","rank_audit.py returns weight intervals, margins, and composition thresholds. appendix_audit.py writes the rational endpoint comparisons and high-precision roots."
+Joint rates and adjusted contrast,"Figure 3, Proposition 3","pooled_cooccurrence.csv, pooled_cooccurrence_by_template.csv, pooled_core_arm_margins.csv, pooled_core_arm_diagnostic.json",appendix_audit.py checks the weighted gap and enumerates overlap allocations. plot_dual.py plots the joint table and conditional rates.
+Projection and agreement,Proposition 4,"geometry_loadings.csv, geometry_projection.csv, geometry_profiles.csv, human_coding_summary.json",rank_audit.py checks pooled recovery. appendix_audit.py gives the ternary separation check and recovered profiles. The human coefficients are retained as reported.
+Margin criterion,Proposition 5,focal_rates.csv for the numeric example,Compare the score margin with opposite perturbations to the two components as in Appendix A.
+Full profile,Figure 5,geometry_profiles.csv,plot_dual.py displays standardized profiles and contrasts. appendix_audit.py tabulates the profiles and computes the simplex optima.
+Model and turn bounds,Figure 6,"condition_coverage.csv, focal_rates.csv, pooled_cooccurrence.csv, strata_by_style.csv, archival_sensitivity.json",archival_sensitivity.py calculates the retained ranges. appendix_audit.py verifies them and writes witnesses for each endpoint.
+Leadership phase diagram,Figure 7,geometry_profiles.csv,plot_dual.py evaluates the boundaries in Proposition 2 and the signed margin.

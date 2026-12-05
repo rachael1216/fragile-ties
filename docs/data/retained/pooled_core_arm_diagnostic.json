@@ -1,0 +1,9 @@
+{
+  "observed_joint": 28,
+  "expected_joint_within_arm_independence": 39.86888193620312,
+  "total_weight": 50.195562268493546,
+  "weighted_mean_gap": 0.2364528137510854,
+  "feasible_joint_allocations": 279,
+  "mh_or_validation_present_vs_absent_min": 0.2967605702828189,
+  "mh_or_validation_present_vs_absent_max": 0.4285689551287823
+}

@@ -1,0 +1,5 @@
+symbol,meaning
+"g, k and h",Prompt groups and a language by style cell
+w and λ,Weight on validation and fraction of the common mix
+"R_g^(b), S_g, L_g","Rate for code b, composite score, and margin over the strongest rival"
+𝓘,Retained information for the audit

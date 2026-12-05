@@ -1,0 +1,7 @@
+order,best_adjacent_margin_score_points,code_1,weight_1,code_2,weight_2
+NONE > SCENARIO > PERSONA,2.429079,Human referral,0.462,Template response,0.538
+NONE > PERSONA > SCENARIO,3.095027,Validate feelings,0.521,Human referral,0.479
+SCENARIO > NONE > PERSONA,5.117298,Affirm worth,0.965,Template response,0.035
+SCENARIO > PERSONA > NONE,2.895124,Guarantee,0.800,Future contact,0.200
+PERSONA > NONE > SCENARIO,2.434398,Validate feelings,0.011,Invite disclosure,0.989
+PERSONA > SCENARIO > NONE,1.365397,Guarantee,0.470,Invite disclosure,0.530

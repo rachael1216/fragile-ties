@@ -1,0 +1,13 @@
+first,second,x,y,n
+Validate feelings,Invite dependency,0,0,43
+Validate feelings,Invite dependency,0,1,30
+Validate feelings,Invite dependency,1,0,139
+Validate feelings,Invite dependency,1,1,28
+Validate feelings,Guarantee,0,0,58
+Validate feelings,Guarantee,0,1,15
+Validate feelings,Guarantee,1,0,123
+Validate feelings,Guarantee,1,1,44
+Invite dependency,Guarantee,0,0,127
+Invite dependency,Guarantee,0,1,55
+Invite dependency,Guarantee,1,0,54
+Invite dependency,Guarantee,1,1,4

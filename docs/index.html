@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An audit of how scoring weights and sample composition change rankings of supportive replies in simulated dialogue.">
+  <title>The Tie That Wasn’t · Fragile Ties</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/focal-rates.js" defer></script>
+  <script src="explore.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span> Fragile Ties</a>
+    <nav aria-label="Main navigation">
+      <a href="#findings">Findings</a>
+      <a href="#explorer">Explorer</a>
+      <a href="materials/index.html">Data and figures</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title">The Tie That Wasn’t</h1>
+        <p class="subtitle">How Weighting and Sample Composition Flip Rankings of Supportive Replies</p>
+        <ul class="authors" aria-label="Authors">
+          <li>Ruiqi Liu<sup>1,2,3,†</sup></li>
+          <li>Caoyi Shen<sup>2,†</sup></li>
+          <li>Yijing Chen<sup>2</sup></li>
+          <li>Yanlan Kang<sup>1,*</sup></li>
+          <li>Tianchen Yang<sup>3,‡</sup></li>
+        </ul>
+        <p class="affiliations"><sup>1</sup> Institute for Medical Philosophy and Future Artificial Intelligence<br><sup>2</sup> Fudan University &nbsp; <sup>3</sup> Shanghai Jiao Tong University</p>
+        <p class="author-notes">† Equal contribution &nbsp; * Corresponding author &nbsp; ‡ Lead corresponding author</p>
+        <div class="actions">
+          <a class="button primary" href="materials/index.html">Browse the materials <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="https://github.com/rachael1216/fragile-ties">GitHub repository <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-result" aria-labelledby="result-title">
+        <p class="small-label" id="result-title">Persona − None · Equal weights</p>
+        <div class="hero-number baseline"><span>−1.590</span><p>Original composition</p></div>
+        <div class="result-divider" aria-hidden="true"><span>↓</span></div>
+        <div class="hero-number common"><span>+0.092</span><p>Common composition</p></div>
+        <p class="result-note">Score points. The common mix aligns language and simulated user style.</p>
+      </aside>
+    </section>
+
+    <section class="sample-strip wrap" aria-label="Archive at a glance">
+      <div><strong>240</strong><span>archived replies</span></div>
+      <div><strong>219</strong><span>simulated dialogues</span></div>
+      <div><strong>3</strong><span>prompt regimes</span></div>
+      <div><strong>2</strong><span>acts in the score</span></div>
+    </section>
+
+    <section class="section wrap abstract" aria-labelledby="question">
+      <div>
+        <p class="small-label">Abstract</p>
+        <h2 id="question">What does a near tie conceal?</h2>
+      </div>
+      <div class="prose">
+        <p>Evaluations of supportive replies can give credit for acknowledging a feeling and for offering a future exchange. An average lets more credit for one act offset less for the other. The ranking also depends on which conversations enter the comparison.</p>
+        <p>We audit 240 replies from 219 simulated English and Chinese dialogues. At a common language and user-style composition, Scenario validates feelings <strong>7.09 percentage points less</strong> often than None and offers future contact <strong>6.55 points more</strong> often. The equal-weight scores differ by just <strong>0.27 points</strong>. The same adjustment takes Persona from last to first, with a <strong>0.092-point</strong> lead.</p>
+        <details class="phase-detail">
+          <summary>See two examples from simulated dialogue</summary>
+          <figure class="plot">
+            <a href="assets/teaser.webp"><img src="assets/teaser.webp" width="1500" height="1112" loading="lazy" alt="Two illustrated excerpts from simulated dialogue show a response acknowledging a feeling and a response offering future contact."></a>
+            <figcaption><strong>Figure 1.</strong> The two acts receive separate codes.</figcaption>
+          </figure>
+        </details>
+      </div>
+    </section>
+
+    <section class="section wrap" id="findings" aria-labelledby="findings-title">
+      <div class="section-heading">
+        <h2 id="findings-title">Inside the reversal</h2>
+        <p>Two acts explain how nearly identical scores can describe different replies, and how a common sample mix changes the leader.</p>
+      </div>
+      <figure class="plot featured">
+        <a href="assets/equal-weight.webp"><img src="assets/equal-weight.webp" width="1500" height="651" loading="lazy" alt="Component rates for None, Scenario and Persona at a common mix, and an equal-weight waterfall. The Persona minus None difference moves from minus 1.590 to plus 0.092 points, with validation adding 2.870 and future contact subtracting 1.188."></a>
+        <figcaption><strong>Figure 4.</strong> At equal weights, the shift in the validation contrast adds 2.870 points to the Persona–None difference. The shift in future contact subtracts 1.188 points.</figcaption>
+      </figure>
+    </section>
+
+    <section class="explorer-zone" id="explorer" aria-labelledby="explorer-title">
+      <div class="section wrap">
+        <div class="section-heading">
+          <h2 id="explorer-title">Explore the rankings</h2>
+          <p>Change the credit for validation and the amount of standardization to see how the three groups rank.</p>
+        </div>
+        <div class="explorer-layout">
+          <form class="controls" aria-label="Scoring and composition controls">
+            <div class="control">
+              <div class="control-title"><label for="validation">Weight on validation</label><output id="validation-value" for="validation">50%</output></div>
+              <input id="validation" type="range" min="0" max="100" step="0.01" value="50">
+              <div class="range-labels" aria-hidden="true"><span>Future contact only</span><span>Validation only</span></div>
+            </div>
+            <div class="control">
+              <div class="control-title"><label for="composition">Weight toward the common mix</label><output id="composition-value" for="composition">100%</output></div>
+              <input id="composition" type="range" min="0" max="100" step="0.01" value="100">
+              <div class="range-labels" aria-hidden="true"><span>Original mix</span><span>Common mix</span></div>
+            </div>
+            <div class="presets">
+              <button type="button" data-composition="0" aria-pressed="false">Original · equal weights</button>
+              <button type="button" data-composition="100" aria-pressed="true">Common · equal weights</button>
+            </div>
+            <noscript><p>The scores shown use equal weights at the common mix. Enable JavaScript to explore other settings.</p></noscript>
+          </form>
+          <div class="scoreboard">
+            <div class="score-head"><h3 id="scores-title">Support score</h3><span>0–100 points</span></div>
+            <ol id="scores" aria-labelledby="scores-title">
+              <li class="regime persona" data-arm="persona"><span class="regime-name">Persona</span><span class="score-track" aria-hidden="true"><span style="--score:47.0037%"></span></span><span class="score-value">47.004</span></li>
+              <li class="regime none" data-arm="none"><span class="regime-name">None</span><span class="score-track" aria-hidden="true"><span style="--score:46.9114%"></span></span><span class="score-value">46.911</span></li>
+              <li class="regime scenario" data-arm="scenario"><span class="regime-name">Scenario</span><span class="score-track" aria-hidden="true"><span style="--score:46.6402%"></span></span><span class="score-value">46.640</span></li>
+            </ol>
+            <p id="ranking" aria-live="polite">Persona leads by 0.092 points over None.</p>
+          </div>
+        </div>
+        <p class="method-note">The explorer interpolates linearly between the two sample compositions, then averages the two act rates with the selected weights. Scores and margins are rounded separately from full-precision rates.</p>
+        <details class="phase-detail">
+          <summary>View the full map of leading groups</summary>
+          <figure class="plot">
+            <a href="assets/phase.webp"><img src="assets/phase.webp" width="1500" height="673" loading="lazy" alt="Leadership regions over validation weight and weight toward the common composition. Persona leads over a narrow range near the common composition."></a>
+            <figcaption><strong>Figure 5.</strong> At the common composition, Persona leads for validation weights from about 45.9% to 52.0%. Its largest lead at that composition is 0.186 points.</figcaption>
+          </figure>
+        </details>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <h2 id="archive-title">What the archive can establish</h2>
+        <p>Counts and rates for the three prompt regimes support the equal-weight comparison. The pooled overlap and prompt-group margins identify a 23.65-percentage-point weighted mean of within-group offer-rate gaps. Some model- and turn-level contrasts are identified as ranges.</p>
+      </div>
+      <figure class="plot">
+        <a href="assets/coverage.webp"><img src="assets/coverage.webp" width="1500" height="536" loading="lazy" alt="Counts of archived replies by Gemini, Claude and Qwen assistants, DeepSeek and ChatGPT user simulators, and prompt regime. Totals are 69 None, 78 Scenario and 93 Persona."></a>
+        <figcaption><strong>Figure 3.</strong> Coverage across the six assistant–simulator pairs. The three group colors share a lightness scale for counts.</figcaption>
+      </figure>
+      <div class="reproduce-callout">
+        <div><h3>Data, figures, and earlier tables</h3><p>Download the retained numerical archive, the current figures, and tables from the early manuscript.</p></div>
+        <a class="button secondary" href="materials/index.html">Open the materials index <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section wrap citation" aria-labelledby="citation-title">
+      <div><h2 id="citation-title">Citation</h2><p>Manuscript citation</p></div>
+      <pre><code>@unpublished{liuShenTheTie,
+  title  = {The Tie That Wasn't: How Weighting and Sample
+            Composition Flip Rankings of Supportive Replies},
+  author = {Liu, Ruiqi and Shen, Caoyi and Chen, Yijing
+            and Kang, Yanlan and Yang, Tianchen},
+  note   = {Manuscript}
+}</code></pre>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span> Fragile Ties</a>
+    <a href="https://github.com/rachael1216/fragile-ties">GitHub repository ↗</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+subset,size,extreme,neither,future_contact_only,validation_only,both,gap_pp
+Following turn,181,min.,43,0,110,28,-20.289855
+Following turn,181,max.,0,30,139,12,+92.052980
+No refusal or final,170,min.,43,0,99,28,-22.047244
+No refusal or final,170,max.,0,30,139,1,+99.285714
+Certainty or help,100,min.,43,29,0,28,-59.722222
+Certainty or help,100,max.,0,30,70,0,+100.000000

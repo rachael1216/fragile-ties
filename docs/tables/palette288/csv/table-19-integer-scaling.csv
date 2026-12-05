@@ -1,0 +1,5 @@
+act,group,stratum_size_lcm,n_times_stratum_size_lcm,positive_total,standardized_margin_integer_target,feasible_stratum_totals
+V,None,756,181440,53,131526,6
+V,Scenario,440,105600,50,69064,71
+O,None,756,181440,13,38706,5
+O,Scenario,440,105600,23,29440,54

@@ -1,0 +1,5 @@
+act,arm,scale,scale_total,positive_total,integer_target,feasible_stratum_vectors,low_rate,high_rate
+V,none,756,181440,53,131526,6,122/195,23/26
+V,scenario,440,105600,50,69064,71,769/1560,3143/3900
+O,none,756,181440,13,38706,5,17/234,22/65
+O,scenario,440,105600,23,29440,54,739/5460,113/260

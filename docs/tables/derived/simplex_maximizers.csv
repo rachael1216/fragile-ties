@@ -1,0 +1,19 @@
+objective,leader_or_order,margin_points,code,weight
+leader_margin,none,21476785/5005584,Human referral,19049/23174
+leader_margin,none,21476785/5005584,Template response,4125/23174
+leader_margin,scenario,65560921/10671048,Affirm worth,47956/148209
+leader_margin,scenario,65560921/10671048,Future contact,100253/148209
+leader_margin,persona,4209515/1593852,Guarantee,3051/10217
+leader_margin,persona,4209515/1593852,Invite disclosure,7166/10217
+minimum_adjacent_margin,none > scenario > persona,150337495/61890744,Human referral,1192066/2578781
+minimum_adjacent_margin,none > scenario > persona,150337495/61890744,Template response,1386715/2578781
+minimum_adjacent_margin,none > persona > scenario,259521955/83851272,Validate feelings,607090/1164601
+minimum_adjacent_margin,none > persona > scenario,259521955/83851272,Human referral,557511/1164601
+minimum_adjacent_margin,scenario > none > persona,464202209/90712368,Affirm worth,1216129/1259894
+minimum_adjacent_margin,scenario > none > persona,464202209/90712368,Template response,43765/1259894
+minimum_adjacent_margin,scenario > persona > none,15651077/5406012,Guarantee,360343/450501
+minimum_adjacent_margin,scenario > persona > none,15651077/5406012,Future contact,90158/450501
+minimum_adjacent_margin,persona > none > scenario,39764257/16334328,Validate feelings,7185/680597
+minimum_adjacent_margin,persona > none > scenario,39764257/16334328,Invite disclosure,673412/680597
+minimum_adjacent_margin,persona > scenario > none,54723695/40078968,Guarantee,784206/1669957
+minimum_adjacent_margin,persona > scenario > none,54723695/40078968,Invite disclosure,885751/1669957

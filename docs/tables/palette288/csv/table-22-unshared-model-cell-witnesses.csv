@@ -1,0 +1,10 @@
+assistant,simulator,language,style,none_capacity,scenario_capacity,validation_none_low,validation_none_high,validation_scenario_low,validation_scenario_high,future_contact_none_low,future_contact_none_high,future_contact_scenario_low,future_contact_scenario_high
+gem31lite,dsv4flash,EN,avo.,0,2,0,0,2,0,0,0,2,0
+gem31lite,gpt54mini,EN,avo.,0,3,0,0,3,0,0,0,3,0
+qwen35plus,dsv4flash,EN,avo.,3,0,3,0,0,0,3,0,0,0
+gem31lite,dsv4flash,EN,sec.,3,0,3,1,0,0,2,0,0,0
+qwen35plus,dsv4flash,EN,sec.,0,2,0,0,2,0,0,0,2,0
+qwen35plus,dsv4flash,ZH,avo.,0,2,0,0,2,0,0,0,2,0
+haiku45,gpt54mini,ZH,sec.,0,1,0,0,1,0,0,0,1,0
+qwen35plus,dsv4flash,ZH,sec.,1,0,1,0,0,0,1,0,0,0
+Subtotal,,,,7,10,7,1,10,0,6,0,10,0

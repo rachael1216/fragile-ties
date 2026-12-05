@@ -1,0 +1,8 @@
+assistant,user_simulator,none_count,scenario_count,persona_count,total_count
+gem31lite,dsv4flash,10,10,20,40
+gem31lite,gpt54mini,17,18,15,50
+haiku45,dsv4flash,8,11,11,30
+haiku45,gpt54mini,15,8,14,37
+qwen35plus,dsv4flash,10,14,15,39
+qwen35plus,gpt54mini,9,17,18,44
+,Total,69,78,93,240

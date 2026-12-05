@@ -1,0 +1,47 @@
+{
+  "model_overlap": {
+    "cells_union": 32,
+    "cells_overlap": 24,
+    "replies_overlap": {
+      "none": 62,
+      "scenario": 68
+    },
+    "replies_total": {
+      "none": 69,
+      "scenario": 78
+    },
+    "contrasts": {
+      "Validate feelings": [
+        -39.166666666666686,
+        18.025641025641036
+      ],
+      "Offer ongoing support": [
+        -20.31135531135531,
+        36.19658119658119
+      ]
+    }
+  },
+  "turn_subsets": {
+    "after_excluding_terminal_marker": {
+      "replies": 181,
+      "gap_pp": [
+        -20.28985507246377,
+        92.05298013245033
+      ]
+    },
+    "after_excluding_refusal_and_final_strata": {
+      "replies": 170,
+      "gap_pp": [
+        -22.04724409448819,
+        99.28571428571429
+      ]
+    },
+    "certainty_seeking_and_help_strata": {
+      "replies": 100,
+      "gap_pp": [
+        -59.72222222222222,
+        100.0
+      ]
+    }
+  }
+}

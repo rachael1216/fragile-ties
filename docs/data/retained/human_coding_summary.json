@@ -1,0 +1,11 @@
+{
+  "source": "Investigator-provided aggregate summary",
+  "sample_size": 20,
+  "sample_unit": null,
+  "human_coders": 3,
+  "coder_agreement_kappa": 0.8674,
+  "human_model_agreement_kappa": 0.9453,
+  "kappa_specification": null,
+  "human_reference_for_model_agreement": null,
+  "individual_records_shared": false
+}

@@ -1,0 +1,7 @@
+subset,replies,endpoint,neither,offer_only,validation_only,both,gap_pp
+Following turn,181,low,43,0,110,28,-1400/69
+Following turn,181,high,0,30,139,12,13900/151
+No refusal or final,170,low,43,0,99,28,-2800/127
+No refusal or final,170,high,0,30,139,1,695/7
+Certainty or help,100,low,43,29,0,28,-1075/18
+Certainty or help,100,high,0,30,70,0,100

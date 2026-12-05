@@ -1,0 +1,7 @@
+composition,pair_first_minus_second,validation_difference_pp,future_contact_difference_pp,crossover_validation_weight
+Observed,NONE–SCENARIO,+12.70903010,-10.64659978,0.45584726
+Observed,NONE–PERSONA,+7.99438990,-4.81533427,0.37591241
+Observed,SCENARIO–PERSONA,-4.71464020,+5.83126551,0.55294118
+Standardized,NONE–SCENARIO,+7.08856421,-6.54611592,0.48010777
+Standardized,NONE–PERSONA,+2.25503663,-2.43976394,0.51967361
+Standardized,SCENARIO–PERSONA,-4.83352758,+4.10635198,0.45932968
