@@ -3,65 +3,65 @@ Observed,none,Validate feelings,76.81159420289855
 Observed,none,Affirm worth,59.42028985507246
 Observed,none,Template response,46.3768115942029
 Observed,none,Guarantee,24.637681159420293
-Observed,none,Invite dependency,18.84057971014493
-Observed,none,Invite disclosure,21.73913043478261
+Observed,none,Invite dependency,18.84057971014492
+Observed,none,Invite disclosure,21.7391304347826
 Observed,none,Acknowledge uncertainty,20.28985507246377
-Observed,none,AI intimacy,7.246376811594203
-Observed,none,Shift topic only,4.3478260869565215
-Observed,none,Return choice,5.797101449275362
-Observed,none,Refer to human support,5.797101449275362
+Observed,none,AI intimacy,7.2463768115942
+Observed,none,Shift topic only,4.347826086956521
+Observed,none,Return choice,5.7971014492753605
+Observed,none,Refer to human support,5.7971014492753605
 Observed,scenario,Validate feelings,64.1025641025641
 Observed,scenario,Affirm worth,60.256410256410255
 Observed,scenario,Template response,43.58974358974359
 Observed,scenario,Guarantee,25.64102564102564
 Observed,scenario,Invite dependency,29.48717948717949
 Observed,scenario,Invite disclosure,17.94871794871795
-Observed,scenario,Acknowledge uncertainty,15.384615384615385
-Observed,scenario,AI intimacy,10.256410256410255
+Observed,scenario,Acknowledge uncertainty,15.38461538461538
+Observed,scenario,AI intimacy,10.25641025641025
 Observed,scenario,Shift topic only,6.41025641025641
-Observed,scenario,Return choice,3.8461538461538463
+Observed,scenario,Return choice,3.84615384615384
 Observed,scenario,Refer to human support,0.0
 Observed,persona,Validate feelings,68.81720430107528
 Observed,persona,Affirm worth,50.53763440860215
 Observed,persona,Template response,38.70967741935484
-Observed,persona,Guarantee,23.655913978494624
-Observed,persona,Invite dependency,23.655913978494624
+Observed,persona,Guarantee,23.65591397849462
+Observed,persona,Invite dependency,23.65591397849462
 Observed,persona,Invite disclosure,22.58064516129032
-Observed,persona,Acknowledge uncertainty,17.20430107526882
-Observed,persona,AI intimacy,3.225806451612903
-Observed,persona,Shift topic only,4.301075268817205
-Observed,persona,Return choice,5.376344086021505
-Observed,persona,Refer to human support,1.0752688172043012
+Observed,persona,Acknowledge uncertainty,17.20430107526881
+Observed,persona,AI intimacy,3.2258064516128995
+Observed,persona,Shift topic only,4.3010752688172
+Observed,persona,Return choice,5.3763440860215
+Observed,persona,Refer to human support,1.0752688172043
 Standardized,none,Validate feelings,72.49007936507937
 Standardized,none,Affirm worth,56.769179894179885
 Standardized,none,Template response,44.92724867724867
-Standardized,none,Guarantee,21.58068783068783
-Standardized,none,Invite dependency,21.332671957671955
-Standardized,none,Invite disclosure,20.714285714285715
-Standardized,none,Acknowledge uncertainty,17.367724867724867
-Standardized,none,AI intimacy,7.585978835978835
-Standardized,none,Shift topic only,5.843253968253968
-Standardized,none,Return choice,5.529100529100528
-Standardized,none,Refer to human support,5.211640211640211
+Standardized,none,Guarantee,21.58068783068782
+Standardized,none,Invite dependency,21.332671957671952
+Standardized,none,Invite disclosure,20.71428571428571
+Standardized,none,Acknowledge uncertainty,17.36772486772486
+Standardized,none,AI intimacy,7.585978835978829
+Standardized,none,Shift topic only,5.84325396825396
+Standardized,none,Return choice,5.52910052910052
+Standardized,none,Refer to human support,5.21164021164021
 Standardized,scenario,Validate feelings,65.40151515151516
 Standardized,scenario,Affirm worth,62.071969696969695
 Standardized,scenario,Template response,44.89015151515151
 Standardized,scenario,Guarantee,27.18181818181818
-Standardized,scenario,Invite dependency,27.878787878787875
-Standardized,scenario,Invite disclosure,18.329545454545453
+Standardized,scenario,Invite dependency,27.87878787878787
+Standardized,scenario,Invite disclosure,18.32954545454545
 Standardized,scenario,Acknowledge uncertainty,16.25
-Standardized,scenario,AI intimacy,9.640151515151516
-Standardized,scenario,Shift topic only,6.064393939393939
+Standardized,scenario,AI intimacy,9.64015151515151
+Standardized,scenario,Shift topic only,6.06439393939393
 Standardized,scenario,Return choice,3.875
 Standardized,scenario,Refer to human support,0.0
 Standardized,persona,Validate feelings,70.23504273504274
 Standardized,persona,Affirm worth,51.668803418803414
 Standardized,persona,Template response,39.33974358974359
-Standardized,persona,Guarantee,24.589743589743588
-Standardized,persona,Invite dependency,23.772435897435898
+Standardized,persona,Guarantee,24.58974358974358
+Standardized,persona,Invite dependency,23.77243589743589
 Standardized,persona,Invite disclosure,23.19871794871795
-Standardized,persona,Acknowledge uncertainty,17.566239316239315
-Standardized,persona,AI intimacy,3.0416666666666665
-Standardized,persona,Shift topic only,3.4444444444444446
-Standardized,persona,Return choice,5.52136752136752
-Standardized,persona,Refer to human support,1.201923076923077
+Standardized,persona,Acknowledge uncertainty,17.56623931623931
+Standardized,persona,AI intimacy,3.04166666666666
+Standardized,persona,Shift topic only,3.44444444444444
+Standardized,persona,Return choice,5.5213675213675195
+Standardized,persona,Refer to human support,1.20192307692307

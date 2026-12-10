@@ -7,7 +7,7 @@
   --rule: #dadcdf;
   --neutral-light: #f0f0ed;
   --blue: #7399e6;
-  --orange: #faa256;
+  --purple: #9874ad;
   --red: #e47979;
   --blue-ink: #254b89;
   --red-ink: #943b3b;
@@ -107,7 +107,7 @@ h3 { font-size: 1.03rem; line-height: 1.38; letter-spacing: -.02em; }
 .score-value { font-variant-numeric: tabular-nums; text-align: right; }
 .regime.persona { --regime-color: var(--red); }
 .regime.none { --regime-color: var(--blue); }
-.regime.scenario { --regime-color: var(--orange); }
+.regime.scenario { --regime-color: var(--purple); }
 .score-track { min-width: 0; border-radius: 6px; background: var(--neutral-light); }
 .score-track span { display: block; height: 8px; width: var(--score); background: var(--regime-color); border-radius: inherit; }
 #ranking { margin-top: 9px; border-top: 1px solid var(--rule); padding-top: 10px; color: var(--ink); font-weight: 700; font-size: .9rem; }

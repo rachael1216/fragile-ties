@@ -1,16 +1,18 @@
 # The Tie That Wasn't
 
-### How Weighting and Sample Composition Flip Rankings of Supportive Replies
+### How Weighting and Sample Composition Change Prompt Rankings in Supportive Dialogue
 
-**Ruiqi Liu**<sup>1,2,3,†</sup>, **Caoyi Shen**<sup>2,†</sup>, **Yijing Chen**<sup>2</sup>, **Yanlan Kang**<sup>1,&#42;</sup>, and **Tianchen Yang**<sup>3,‡</sup>
+**Ruiqi Liu**<sup>1,2,3,†</sup>, **Caoyi Shen**<sup>2,†</sup>, **Yijing Chen**<sup>2,†</sup>, **Yanlan Kang**<sup>1,&#42;</sup>, and **Tianchen Yang**<sup>3,&#42;</sup>
 
-<sup>1</sup> Institute for Medical Philosophy and Future Artificial Intelligence  
-<sup>2</sup> Fudan University  
+<sup>1</sup> Institute for Medical Philosophy and Future Artificial Intelligence<br>
+<sup>2</sup> Fudan University<br>
 <sup>3</sup> Shanghai Jiao Tong University
 
-<sup>†</sup> Equal contribution · <sup>&#42;</sup> Corresponding author · <sup>‡</sup> Lead corresponding author
+<sup>†</sup> Equal contribution · <sup>&#42;</sup> Corresponding authors
 
-[Project website](https://rachael1216.github.io/fragile-ties/) · [Data and figures](DATA.md) · [Early tables (PDF)](docs/tables/palette288/archived-tables.pdf)
+[arXiv record](https://arxiv.org/abs/2611.41241) · [Project website](https://rachael1216.github.io/fragile-ties/) · [Data and figures](DATA.md) · [Early tables (PDF)](docs/tables/palette288/archived-tables.pdf)
+
+The materials below accompany the revised manuscript. The arXiv record lists its public versions.
 
 ## Research question
 
@@ -32,7 +34,7 @@ We audit 240 assistant replies from 219 simulated English and Chinese dialogues.
 | --- | --- |
 | [Retained data](docs/data/retained/) | Aggregate counts and rates, archived projections, and coding-agreement and sensitivity summaries |
 | [Derived tables](docs/tables/derived/) | Full code-rate contrasts, recovered profiles, exact weights, and endpoint witnesses |
-| [Current figures](docs/figures/) | Thirteen figures in PDF and SVG |
+| [Current figures](docs/figures/) | Thirteen figures from the revised manuscript in PDF and SVG |
 | [Early Palette 288 tables](docs/tables/palette288/) | Earlier Tables 2, 3 and 6–24 as individual CSVs and one bookmarked PDF |
 
 The [materials index](DATA.md) describes the files individually and identifies each historical table by its number and page in the early manuscript.
@@ -42,9 +44,10 @@ The [materials index](DATA.md) describes the files individually and identifies e
 ```bibtex
 @unpublished{liuShenTheTie,
   title  = {The Tie That Wasn't: How Weighting and Sample Composition
-            Flip Rankings of Supportive Replies},
+            Change Prompt Rankings in Supportive Dialogue},
   author = {Liu, Ruiqi and Shen, Caoyi and Chen, Yijing
             and Kang, Yanlan and Yang, Tianchen},
-  note   = {Manuscript}
+  note   = {Revised manuscript},
+  url    = {https://arxiv.org/abs/2611.41241}
 }
 ```

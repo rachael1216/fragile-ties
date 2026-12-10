@@ -34,9 +34,9 @@ The archived code for **Future contact** appears as `Invite dependency` in the r
 
 | Figure | Description | Download |
 | ---: | --- | --- |
-| 1 | Validation and offers of future contact | [PDF](docs/figures/teaser.pdf) · [SVG](docs/figures/teaser.svg) |
+| 1 | Dialogue archive, analysis, and principal findings | [PDF](docs/figures/teaser.pdf) · [SVG](docs/figures/teaser.svg) |
 | 2 | Sample composition | [PDF](docs/figures/sample.pdf) · [SVG](docs/figures/sample.svg) |
-| 3 | Assistant and simulator coverage | [PDF](docs/figures/model_coverage.pdf) · [SVG](docs/figures/model_coverage.svg) |
+| 3 | Reply counts and shares by assistant–simulator pair | [PDF](docs/figures/model_coverage.pdf) · [SVG](docs/figures/model_coverage.svg) |
 | 4 | Component rates and the equal-weight reversal | [PDF](docs/figures/equal_weight.pdf) · [SVG](docs/figures/equal_weight.svg) |
 | 5 | Leading groups across weights and compositions | [PDF](docs/figures/phase.pdf) · [SVG](docs/figures/phase.svg) |
 | 6 | Joint occurrence of the two focal acts | [PDF](docs/figures/cooccurrence.pdf) · [SVG](docs/figures/cooccurrence.svg) |
@@ -46,7 +46,7 @@ The archived code for **Future contact** appears as `Invite dependency` in the r
 | 10 | Weight allocations for groups and rankings | [PDF](docs/figures/simplex_weights.pdf) · [SVG](docs/figures/simplex_weights.svg) |
 | 11 | Exact code combinations and active-code counts | [PDF](docs/figures/profile_patterns.pdf) · [SVG](docs/figures/profile_patterns.svg) |
 | 12 | Bounds on the within-group offer-rate gap | [PDF](docs/figures/group_gap_bounds.pdf) · [SVG](docs/figures/group_gap_bounds.svg) |
-| 13 | Model-pair contributions at the two endpoints | [PDF](docs/figures/model_witnesses.pdf) · [SVG](docs/figures/model_witnesses.svg) |
+| 13 | Shared model-pair coverage and contributions to sharp bounds | [PDF](docs/figures/model_witnesses.pdf) · [SVG](docs/figures/model_witnesses.svg) |
 
 ## Early Palette 288 tables
 

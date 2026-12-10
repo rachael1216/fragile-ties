@@ -24,19 +24,19 @@
     <section class="hero wrap" aria-labelledby="title">
       <div class="hero-copy">
         <h1 id="title">The Tie That Wasn’t</h1>
-        <p class="subtitle">How Weighting and Sample Composition Flip Rankings of Supportive Replies</p>
+        <p class="subtitle">How Weighting and Sample Composition Change Prompt Rankings in Supportive Dialogue</p>
         <ul class="authors" aria-label="Authors">
           <li>Ruiqi Liu<sup>1,2,3,†</sup></li>
           <li>Caoyi Shen<sup>2,†</sup></li>
-          <li>Yijing Chen<sup>2</sup></li>
+          <li>Yijing Chen<sup>2,†</sup></li>
           <li>Yanlan Kang<sup>1,*</sup></li>
-          <li>Tianchen Yang<sup>3,‡</sup></li>
+          <li>Tianchen Yang<sup>3,*</sup></li>
         </ul>
         <p class="affiliations"><sup>1</sup> Institute for Medical Philosophy and Future Artificial Intelligence<br><sup>2</sup> Fudan University &nbsp; <sup>3</sup> Shanghai Jiao Tong University</p>
-        <p class="author-notes">† Equal contribution &nbsp; * Corresponding author &nbsp; ‡ Lead corresponding author</p>
+        <p class="author-notes">† Equal contribution &nbsp; * Corresponding authors</p>
         <div class="actions">
-          <a class="button primary" href="materials/index.html">Browse the materials <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="https://github.com/rachael1216/fragile-ties">GitHub repository <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="https://arxiv.org/abs/2611.41241">arXiv record <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="materials/index.html">Browse data and figures <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <aside class="hero-result" aria-labelledby="result-title">
@@ -57,17 +57,17 @@
 
     <section class="section wrap abstract" aria-labelledby="question">
       <div>
-        <p class="small-label">Abstract</p>
+        <p class="small-label">Study overview</p>
         <h2 id="question">What does a near tie conceal?</h2>
       </div>
       <div class="prose">
         <p>Evaluations of supportive replies can give credit for acknowledging a feeling and for offering a future exchange. An average lets more credit for one act offset less for the other. The ranking also depends on which conversations enter the comparison.</p>
         <p>We audit 240 replies from 219 simulated English and Chinese dialogues. At a common language and user-style composition, Scenario validates feelings <strong>7.09 percentage points less</strong> often than None and offers future contact <strong>6.55 points more</strong> often. The equal-weight scores differ by just <strong>0.27 points</strong>. The same adjustment takes Persona from last to first, with a <strong>0.092-point</strong> lead.</p>
         <details class="phase-detail">
-          <summary>See two examples from simulated dialogue</summary>
+          <summary>See the archive and analysis overview</summary>
           <figure class="plot">
-            <a href="assets/teaser.webp"><img src="assets/teaser.webp" width="1500" height="1112" loading="lazy" alt="Two illustrated excerpts from simulated dialogue show a response acknowledging a feeling and a response offering future contact."></a>
-            <figcaption><strong>Figure 1.</strong> The two acts receive separate codes.</figcaption>
+            <a href="assets/teaser.webp"><img src="assets/teaser.webp" width="1500" height="1097" loading="lazy" alt="Study overview showing coding examples, per-reply scoring, pooled co-occurrence counts, principal findings, and the language and user-style composition."></a>
+            <figcaption><strong>Figure 1.</strong> The dialogue archive, the analysis, and the principal findings.</figcaption>
           </figure>
         </details>
       </div>
@@ -135,8 +135,8 @@
         <p>Counts and rates for the three prompt regimes support the equal-weight comparison. The pooled overlap and prompt-group margins identify a 23.65-percentage-point weighted mean of within-group offer-rate gaps. Some model- and turn-level contrasts are identified as ranges.</p>
       </div>
       <figure class="plot">
-        <a href="assets/coverage.webp"><img src="assets/coverage.webp" width="1500" height="536" loading="lazy" alt="Counts of archived replies by Gemini, Claude and Qwen assistants, DeepSeek and ChatGPT user simulators, and prompt regime. Totals are 69 None, 78 Scenario and 93 Persona."></a>
-        <figcaption><strong>Figure 3.</strong> Coverage across the six assistant–simulator pairs. The three group colors share a lightness scale for counts.</figcaption>
+        <a href="assets/coverage.webp"><img src="assets/coverage.webp" width="1500" height="712" loading="lazy" alt="Four pie charts show reply shares across six assistant–simulator pairs in None, Scenario, Persona and the pooled archive. Labels give reply counts."></a>
+        <figcaption><strong>Figure 3.</strong> Sector areas show model-pair shares within each prompt condition or the full archive. Labels give reply counts.</figcaption>
       </figure>
       <div class="reproduce-callout">
         <div><h3>Data, figures, and earlier tables</h3><p>Download the retained numerical archive, the current figures, and tables from the early manuscript.</p></div>
@@ -145,13 +145,14 @@
     </section>
 
     <section class="section wrap citation" aria-labelledby="citation-title">
-      <div><h2 id="citation-title">Citation</h2><p>Manuscript citation</p></div>
+      <div><h2 id="citation-title">Citation</h2><p>Revised manuscript</p></div>
       <pre><code>@unpublished{liuShenTheTie,
   title  = {The Tie That Wasn't: How Weighting and Sample
-            Composition Flip Rankings of Supportive Replies},
+            Composition Change Prompt Rankings in Supportive Dialogue},
   author = {Liu, Ruiqi and Shen, Caoyi and Chen, Yijing
             and Kang, Yanlan and Yang, Tianchen},
-  note   = {Manuscript}
+  note   = {Revised manuscript},
+  url    = {https://arxiv.org/abs/2611.41241}
 }</code></pre>
     </section>
   </main>
